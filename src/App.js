@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import "./App.css";
 
 function App() {
-  // एक state बनवू - सुरुवातीला message "Hello World!" असेल
+  //  state  message "Hello World!" 
   const [message, setMessage] = useState("Hello World!");
 
   return (
@@ -15,6 +15,10 @@ function App() {
       <button onClick={() => setMessage("Welcome To React Java")}>
         Click Me
       </button>
+     
+      <button onClick={() => setMessage("thank you")}>
+        click me
+        </button>
     </div>
   );
 }
